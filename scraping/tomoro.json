@@ -1,0 +1,6537 @@
+[
+  {
+    "id": "0ef653ec-a3cf-4882-8a01-b07b43d4255c",
+    "name": "Grapefruit Americano",
+    "description": "Perpaduan wangi grapefruit yang khas dengan aroma TOMORO Cafe Americano, menciptakan kombinasi yang sempurna dan pilihan yang tepat untuk musim panas.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/516dddf4-d9f6-40bc-b92a-46c05534c2db_menu-item-image_1715246108549.jpg",
+    "price": {
+      "original": 20000,
+      "selling": 10000
+    },
+    "category": "Americano Party Series",
+    "options": [
+      {
+        "id": "e825c394-f20c-48e3-9595-2fad595714f1",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "56021f6c-82dc-412b-8a3b-fac570ad9030",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "d5eae501-6e58-4aaf-9ab4-b48d0733f75d",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "b1042eb2-bf01-4de8-9c81-d85d17d99797",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "69b90cc3-2f08-4cba-a56f-41adbbc4ac53",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "eb7e17b0-c13c-4fba-8740-c0e02cace626",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bb378157-fc74-4123-a289-8026bce4ec61",
+    "name": "Lemonade Americano",
+    "description": "Ekstrak lemon dicampur dengan Cafe Americano, memberikan sensasi rasa yang sangat berbeda. Sangat menyegarkan dan cocok untuk pelepas dahaga.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/261196db-b475-40bd-ac7c-991963af54a6_menu-item-image_1715246171183.jpg",
+    "price": {
+      "original": 20000,
+      "selling": 10000
+    },
+    "category": "Americano Party Series",
+    "options": [
+      {
+        "id": "d0baa3b8-b7fa-44e8-b041-1883dea025fd",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "bd7df29b-419b-4c6c-91a5-c0b3f52c8b29",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "367487ca-edf3-4acf-8e1f-d86a690e56ea",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "5f2b105c-ab1b-463f-99a4-ec8210a72450",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "bb47f6cf-46c2-4ecd-a5e1-687cf097dcaa",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "a25d82fa-3a40-49c9-8f89-08da42d2abbe",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1ea4d3ab-8496-4c6d-a07a-c6f77feeb443",
+    "name": "Jasmine Americano",
+    "description": "Wangi teh melati dipadukan dengan aroma kopi yang menyegarkan, memberikan sensasi yang luar biasa untuk minuman ini.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/bd547977-e996-411f-9d33-cba66047720d_menu-item-image_1715246415269.jpg",
+    "price": {
+      "original": 20000,
+      "selling": 12000
+    },
+    "category": "Americano Party Series",
+    "options": []
+  },
+  {
+    "id": "388f5420-a3fa-4e8a-8381-4f6a0793f356",
+    "name": "Caramel Cheese Latte",
+    "description": "Perpaduan antara tomoro blend espresso, sirup caramel dan cheese milk yang creamy dan gurih",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c79e614f-059f-4a6c-a140-65e3c050cf8e_1vwqRFM73tpoa8M3OApeNQfOdNQRJANmj.png",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Cheese Latte Series",
+    "options": [
+      {
+        "id": "d336355c-ffa4-4d91-a31a-b7835716651f",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ae5a2837-e331-42c2-a127-49ff4e429c99",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "92e40f06-b6d7-4542-9220-d7143fdaf650",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "75192910-0622-41eb-8762-99db71271246",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "c4e6f09d-5b5c-4f97-ae87-6be3aa8d52bd",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "ef824161-375f-4eb5-8d3f-5eed679a5e6f",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a67bca60-2850-477a-a61c-e19b7c0a6263",
+    "name": "Cheese Cloud Latte",
+    "description": "Perpaduan antara tomoro blend espresso, susu yang creamy, dan cheese cloud foam yang manis gurih dan lembut",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/cd7d8266-d389-403c-ad58-987dfc36d61f_1poIMDlpELpSKYmVws3tRLlMX0bl2QQNU.png",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Cheese Latte Series",
+    "options": [
+      {
+        "id": "d274b654-b68f-4383-98ab-54b56fe225c9",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "7ec2f58f-5a68-462f-aa47-5d5de7ffcaa3",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "1d5cce17-44ef-4485-96e5-357c0e825357",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "e20d6278-9809-4973-a34b-98a1c4ecbd7b",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "e215bc70-870b-4ac3-b8e9-e7036346920f",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "a2c416e0-63c5-4ac5-9550-dcf401961c19",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "87712426-830c-487d-b859-6be93b9e07d1",
+    "name": "Caffe Americano",
+    "description": "Rasa Espresso yang kaya di tuangkan ke dalam air panas, mempertahankan crema yang sempurna dalam cangkir dengan cita rasa cokelat hazelnut dan gula merah.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d445953b-6298-4e68-be75-70f34fbb7d99_4ac40cbc-e325-4970-9640-c5e94e1d1532.png",
+    "price": {
+      "original": 18000,
+      "selling": 9000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "6777697e-f3f4-46b9-9fbf-c4d48887d2ae",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "0cc11a2b-8db3-4443-8e2b-aec9f6b801d6",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "6a66da67-2e0e-4d58-9d2c-36478d6a85c1",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "52ba631e-a469-4772-90a9-d411610285a8",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "58ad2247-1470-4480-bcc1-341e6fc4ddc5",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "1116de41-298c-444b-baef-35968c477949",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 6
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "71ae1dd2-d969-414d-a342-9248b5b3075b",
+    "name": "Kopi Susu Aren",
+    "description": "Kombinasi dari kopi, gula aren asli dan susu yang creamy",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c0696abe-0f9f-4355-849a-f3223b6f0bde_menu-item-image_1717253635738.jpg",
+    "price": {
+      "original": 18000,
+      "selling": 9000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "1a227e40-982a-4f0e-9c57-d903c7637038",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "e52f66e0-d3b7-4b15-8eda-3b6745712b91",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "3aca331f-e3ac-42e7-9c39-40f69d399843",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "1a9469f8-973f-46aa-a1bf-24cf8e0c4505",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "58b96385-51ae-449d-8b86-1fc542d312ea",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "6c93bd27-6fcc-4753-8064-78bbb37ba509",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "51291b9a-6532-4845-bcbd-8694996a242a",
+    "name": "TOMORO Coconut Latte",
+    "description": "Welcome Coconut Latte paling asli pertama di Indonesia yang bisa buat ngopi lebih enak terbuat dari buah dan air kelapa asli.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5a6d1e20-43b8-46c0-ad16-f878e4764a09_08cdcce6-5b69-40f2-a9d8-696e73a915d1.png",
+    "price": {
+      "original": 23000,
+      "selling": 11500
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "98c918b1-4eb7-447e-8ac0-e1d082716c77",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "e2bb781b-7656-44d7-89ee-03994dd48c8b",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "af51d4b5-a5c6-4e80-8047-8b9577d9e703",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "4b1716e7-e660-4e7a-9641-beb4d94e8eec",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "7a1a094a-97a2-4c47-9c24-5cf51f126aab",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "e64d045c-8a9a-49eb-be0b-693059cf8593",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5cfba4b5-3541-4b90-bfb2-33c5b8811fe6",
+    "name": "Caffe Latte",
+    "description": "\"Latte\" di Italia berarti susu. Campuran antara kopi dan susu yang seimbang dengan busa susu yang tipis dan lembut di atasnya dan disajikan dengan tanpa gula.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5a6d1e20-43b8-46c0-ad16-f878e4764a09_08cdcce6-5b69-40f2-a9d8-696e73a915d1.png",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "6bbf1052-c0ab-4e20-ae3f-0defe24af9e4",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "c1c8c547-c9eb-4750-b924-f61a4f3743c9",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "12626588-da3d-4cfc-adcc-69531b9cd627",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "ba715b02-899f-4c22-904a-b3356eb65879",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "f92d2a22-2b1f-432b-9f3b-c1e426e8f1d8",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "4630eee1-9e8f-4c99-ae19-96074cc8624d",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "34991d2b-5323-455b-82e9-1ed11d53f68a",
+    "name": "Cappuccino",
+    "description": "Cappuccino membutuhkan keterampilan dari barista terbaik, perpaduan espresso yang sempurna dengan susu dan busa susu yang lebih tebal.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a603cc0d-b6d6-4687-9507-7bdc720bf5d1_3a2baff0-16af-4cc1-9e6b-72ea93fdf3c0.png",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "46ee0899-baac-42c3-8c74-e70cc82bb053",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "20605342-3f56-4034-ae05-b970070b2ba1",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "d08e6c54-6b2f-4719-9819-9e647d3def9e",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "a7db9d1e-24a5-425b-988b-75c385840221",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "9ddee0c9-63ee-4282-bde2-c4961349a459",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "636d6c04-d51a-490a-aa98-95c01227423b",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ea096824-a748-4932-b80d-b16500489f69",
+    "name": "Spanish Latte",
+    "description": "Perpaduan antara TOMORO Blend espresso dan susu yang creamy dengan rasa manis pada setiap tegukan",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/4538b328-8886-47e2-acb2-85094c96557e_menu-item-image_1715242415352.jpg",
+    "price": {
+      "original": 25000,
+      "selling": 12500
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "3d28bad9-0f83-4c20-8259-0ab8dc324990",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "c3fbae30-cc5a-4c7d-a438-eb5f4c29cd95",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "580a4ebf-43d2-4a63-9d65-1ca515bdb59e",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "87f3af72-b165-4cc1-831c-98eaaec00aef",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "a0530af7-cf1e-4248-ba06-4ddc1cc7f535",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "e99f2964-7260-4f1e-b867-24fc9ab876bd",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "34a342f4-7d31-49b3-8764-37c6d7bd999d",
+    "name": "Caffe Mocha",
+    "description": "Kaya akan espresso dan saus cokelat ganache yang di kombinasi dengan susu steam yang lembut.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/97b49d36-c6f3-4c3b-aa50-bb0526283171_418d32a4-fe2e-472f-b162-8eb647e03f1b.png",
+    "price": {
+      "original": 25000,
+      "selling": 12500
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "66484b47-eaf6-4bbf-9ac4-6fa7ef311f07",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "e511f086-2605-4a1d-b6cb-3adf368c4b99",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "2017c2c9-57c8-450b-b839-9584e48c18a1",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "6ecb32ad-36ba-4570-8330-fe0badd119e6",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "3a900431-cc49-40c1-863d-d1d681969507",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "0a4434ee-20bf-45fd-afbb-ab62f4e8bd10",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey SYrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "70405028-428e-4044-a5c7-a35d9329e6a7",
+    "name": "Coconut Aren Latte",
+    "description": "Welcome Coconut Latte paling asli pertama di Indonesia yang bisa buat ngopi lebih enak terbuat dari buah dan air kelapa asli.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ca13828d-3be8-402d-9804-a5bd7cb2728b_9e7c646f-6f7f-40c6-a4c2-18fe8d134e88.png",
+    "price": {
+      "original": 25000,
+      "selling": 12500
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "0cf98a68-dd1b-42f3-97f4-62ef11e41a37",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "de5090a7-7616-47fa-843c-832ca909ff47",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "a6ab9ab4-afa7-4128-b1f9-a7b9e1c80caa",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "0a4f3d57-027b-4ef3-a91e-675ed3306f72",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "d56cbafc-2602-46f6-861e-016cc364e0b2",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "867d9f21-71d6-4d98-8a1e-7f97f6aa2bae",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bd8adeed-617f-471f-be93-ce5f408052c4",
+    "name": "Caramel Macchiato",
+    "description": "Welcome Coconut Latte paling asli pertama di Indonesia yang bisa buat ngopi lebih enak terbuat dari buah dan air kelapa asli.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a8e64f8a-89a4-4e33-b22c-c75ed8ffbb85_0cc7d8b7-60e1-4298-b7b6-b53118d78fd2.png",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "fac61924-8c78-4bda-8002-e47b8a672ece",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "048aaf79-f61d-434f-95c2-86232bf752d0",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "5645340f-d4ec-47bb-a593-782e7d85eb68",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "660adbd4-cca0-4b3a-98fe-77c6b63c2c14",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "d00c5753-3765-49c4-a7bf-d5fcf3757a34",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "3fe43c32-ca40-4e22-a8da-b42044a5bb31",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "344523bd-b728-497a-a8c6-19ec06f15a9c",
+    "name": "Spanish Aren Latte",
+    "description": "Perpaduan antara TOMORO Blend espresso, susu yang creamy dengan rasa manis dan sirup gula aren pada setiap tegukan",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/e9e8a9ce-d527-4e05-b875-5804bd93fcd8_menu-item-image_1715242454078.jpg",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "a8d6b24a-18f8-49d3-9a70-9d95b0107d0c",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "bfdd7708-e7d8-47e5-aff6-04785afcf9d3",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "dd232ad5-9075-4814-aab6-332f6287dade",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "5b453be0-dbed-4049-bb16-fd7e5e6b0fe4",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "6901a133-724e-4d8b-87f8-25c3c10e13a0",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "5b140a43-ff4d-4c79-af99-e0276f386c6b",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "70257cc6-b127-47c2-abc3-956ad2c671df",
+    "name": "Manuka Oat Latte",
+    "description": "Perpaduan madu manuka dengan susu oat yang sehat, menjadikan minuman ini cocok buat kalian yang sedang menjalankan hidup sehat.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/e9e8a9ce-d527-4e05-b875-5804bd93fcd8_menu-item-image_1715242454078.jpg",
+    "price": {
+      "original": 30000,
+      "selling": 15000
+    },
+    "category": "Classic Coffee",
+    "options": [
+      {
+        "id": "8de62e1f-bc08-4882-b999-655577416e2b",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "3c58ce01-054a-4e17-87e6-14bfd855612e",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "bfac8dd5-fc34-4525-ac4d-32b81dd52d0f",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "fde86e17-3386-437f-a9d9-c756915c803f",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "e7c44687-34f5-4746-9466-eee2c507b3a2",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "cffbce9a-6a27-4d01-9546-5f8c7233b815",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22638bea-d3d9-4e85-bf2c-67dd6d9b31e4",
+    "name": "Sea Salt Cloud Chocolate",
+    "description": "Perpaduan coklat premium dan susu dengan sea salt cloud foam diatasnya",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/16d5e5c2-e95e-4f17-857a-8c2591f0d0e9_1fHK-Sjj2UhQWRfVvjcHDOTH2tgf5bbeW.jpeg",
+    "price": {
+      "original": 28000,
+      "selling": 14000
+    },
+    "category": "Cloud Series",
+    "options": [
+      {
+        "id": "70ea9834-2a19-494a-a005-db4f237e3ffd",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "4e54997e-2a9b-47e9-acc9-c9d6fae60c46",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "1338a22d-d9db-4121-9588-09b685652f97",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "db0cb63c-fce0-4425-ac87-d80e22f96d29",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "dd25b6b5-904c-46a2-a044-00e71446b900",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "44ab134f-63de-43d0-a04d-162dd1ace56c",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4511b16e-8a11-4669-9300-3612c7613df1",
+    "name": "Sea Salt Cloud Matcha Latte",
+    "description": "Perpaduan Matcha dan Susu dengan tambahan Vanilla Cloud Foam diatasnya",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/0f84ae6b-c6e4-496c-8665-5cfc79119bb6_1ikPGiJwjfvepAg23_lJzFXh8uFgij93Q.jpeg",
+    "price": {
+      "original": 30000,
+      "selling": 15000
+    },
+    "category": "Cloud Series",
+    "options": [
+      {
+        "id": "a738fb6f-fc1d-49bc-a858-3c5733e1d77e",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "fa68ebaa-1b83-4132-afa5-55437b533f91",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "dadd10f4-6c64-485f-a396-059912db0690",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "b60fd10a-28b8-4f0e-a960-38d5f9a4e8f8",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "ff663eb5-07ec-431b-8517-2756052a67d2",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "49251056-c229-4ad3-894e-d21520e02d8d",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4faa4c2-241d-4be6-805c-5a8ed21ce2aa",
+    "name": "Matcha Frappe",
+    "description": "Kombinasi premium matcha dan susu segar. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/709a2e48-a2de-4087-ba96-1de97d60e0a3_menu-item-image_1715249675825.jpg",
+    "price": {
+      "original": 27000,
+      "selling": 13500
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "4fca6e9d-9656-42d0-adee-7b72780a9a5f",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "857f5a7a-bedb-43b4-8896-13efb9e5bd0b",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "30ce35c0-5e42-4d48-aec2-9ae95ca95ffd",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a2277409-740d-42a5-a346-721be70a0f6f",
+    "name": "Coffee Frappe",
+    "description": "Espresso yang dicampur dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/f423a3a0-f5c6-4641-8530-f8f98d146298_menu-item-image_1715247230895.jpg",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "e6c40604-37a0-4750-8392-97f5df6437bb",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "7756d19a-cbaf-4924-a744-e7eb2d59578f",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "d6c27ec0-4e62-443f-bd40-08b3afe515fe",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "468b003a-a858-4979-95a0-835cdae9e4fd",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "fcc0bfbc-d4d7-4a3e-ad83-b73875496ede",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "27f3b99d-efec-4462-b4d4-42ec16682b4f",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bf4035fb-dc43-46b5-a021-51bc12d2102f",
+    "name": "Chocolate Frappe",
+    "description": "Cokelat yang dicampur dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/9e704149-f901-4ed7-8147-06a6067e230c_menu-item-image_1715247188361.jpg",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "c3233094-3f67-4de2-a220-86712dc0a9c3",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "2cc2faa7-a165-4319-bb56-cda6fda67e07",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "d317bcd4-8660-4e64-8b2f-12b11fe50518",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "4f89207e-22fc-4876-89e3-44a7ae3077c8",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "9e178e5e-b8fb-4938-ad74-0875fa187d13",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "453fa48a-16b3-48d9-afb6-4500a41a96e2",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f01ec9e8-32c6-4f0d-8775-912ab65d09a4",
+    "name": "Caffe Mocha Frappe",
+    "description": "Espresso dan cokelat yang dicampurkan dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5352188d-e270-4090-b195-c0ade0c97c34_menu-item-image_1715249651165.jpg",
+    "price": {
+      "original": 25000,
+      "selling": 12500
+    },
+    "category": "Frappe",
+    "options": []
+  },
+  {
+    "id": "03ffca7a-1f5b-4dfe-bbfd-232bdb95666b",
+    "name": "Aren Latte Frappe",
+    "description": "Kombinasi Espresso, gula aren yang di campur dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/1a9d235a-4457-4150-8789-51419bb0d1fa_menu-item-image_1715249549150.jpg",
+    "price": {
+      "original": 25000,
+      "selling": 12500
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "0443e6d9-2143-4b8d-93d1-5fb9f10a2d25",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "de0f8cb7-5a0e-42a9-a90f-bf2c4030ffc8",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "cd8dff32-58a8-4ea9-acfc-2f8033127b4c",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "61cbbab9-7b9c-4b90-80df-8f9032a0d19b",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "47eaec7e-dac8-43ba-bd94-98266575972c",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "5ef05f5d-1759-4bfd-9461-c1809913136a",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3c6e9720-6e59-440b-92f7-0602e747110e",
+    "name": "Oat Aren Frappe",
+    "description": "Kombinasi Espresso, gula aren yang di campur dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/96873215-92f7-4e4d-b359-727398a31c03_menu-item-image_1715244983106.jpg",
+    "price": {
+      "original": 27000,
+      "selling": 13500
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "930de9c9-e472-4794-97c4-2fff0ee948d9",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "81e6fb44-c2f0-4954-8bd8-5c661306e460",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "acd2bd04-7fee-45bf-8ee7-ce1936eb280d",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "56d65112-db4f-43e4-a9b4-6da87211b973",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "0a26c46f-9f30-4f19-9608-830b820b8bed",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "5d9454b1-aee8-44c0-8178-9b5117ebf4b5",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "efac8574-c937-4081-87d0-aa2d42a1b410",
+    "name": "Coconut Aren Frappe",
+    "description": "Perpaduan susu kelapa asli yang diblend dengan sirup gula aren, menjadikan minuman ini cocok untuk semua orang. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c5e52b89-041b-4928-aa65-6653103a7108_menu-item-image_1715249704411.jpg",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Frappe",
+    "options": [
+      {
+        "id": "fa8016ab-63ee-4c9c-9717-70cfcd6b81c6",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ca1aca38-eeac-495f-acc8-130ae20d3ccb",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "a6b337b6-346f-45a9-8f41-b48b34c770da",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "13bb1cdb-0578-4564-a11f-f0bb692f6d4b",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "2e783602-d083-4dc2-a178-6238862cd1b8",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "d6885876-f9a2-4489-b605-401f6d9fa0c7",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d9777021-a988-46af-b94a-508813768c75",
+    "name": "Peach Americano",
+    "description": "Perpaduan antara espresso dari TOMORO Blend dan Peach Puree asli, menghasilkan rasa manis yang menyegarkan.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6a2571ce-4c1c-437e-9811-b67ffcea0d04_1Q_B05KfO8q4XuxYGEZ0FnEKrSt-itdBQ.jpeg",
+    "price": {
+      "original": 19000,
+      "selling": 9500
+    },
+    "category": "Fruity Series",
+    "options": [
+      {
+        "id": "7b974b16-1194-4b9a-b2db-073d32ba8ef3",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ddc9c32f-97aa-405a-bf6d-4f4d93afe194",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "f1574111-3e31-45a2-a387-851b8687d8cb",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "6c913a4b-357e-48c9-be6c-a1643c65adfc",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "ea1fa03a-772c-4759-8832-931d6e615397",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "bdbee8d7-fa90-4c93-95f8-c2ae9df29ce8",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3f0a99be-ae14-44e6-ab62-624a4bd7e4e4",
+    "name": "Peach Coconut Frappe",
+    "description": "Perpaduan Susu Kelapa Asli yang di blend dengan es, ditambahkan rasa manis dari Peach Puree Asli, menghasilkan rasa yang menyegarkan.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/274812f0-ced2-44b1-ad8c-4aab84e5d5b9_1BrylPCsAofdnbnPfRfFzieLC4j92MOJd.jpeg",
+    "price": {
+      "original": 19000,
+      "selling": 9500
+    },
+    "category": "Fruity Series",
+    "options": [
+      {
+        "id": "e172cd37-10f3-4d62-ad49-661c116bcfef",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ff36c7a3-c2a7-4f0a-941c-4534f0892bcd",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "34cc2b2e-2dbb-49f2-a642-f51a2d989208",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "e66dab70-d5fa-46e9-b56a-ea67bfc2fafe",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "1d80595f-aad8-4587-8f26-c141def4f1cd",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "50944944-ea3f-4352-81c1-a77537d56c83",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08c7a789-e0d7-4c24-8d59-aaa3361bbaa8",
+    "name": "Jasmine  Milk Tea",
+    "description": "Daun teh Jasmine asli dengan proses canggih dipadukan dengan susu berkualitas, kenikmatannya menyegarkan, alami, kaya aroma dan juga rasa.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ec66fdde-1fab-4d21-bb58-36814611864e_1SaZFOvaa0zScWYTvu_NtpJmsseveis56.jpeg",
+    "price": {
+      "original": 19000,
+      "selling": 9500
+    },
+    "category": "Milk Tea Series",
+    "options": []
+  },
+  {
+    "id": "202c9621-3c68-4f63-acbc-b019d19d6487",
+    "name": "Matcha Frappe",
+    "description": "Kombinasi premium matcha dan susu segar. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d6646be4-8e26-45a6-a91c-2736b5c3696a_372ca348-7e87-4222-a536-45aeb5f34a5a.jpeg",
+    "price": {
+      "original": 27000,
+      "selling": 13500
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "3d882299-0ba1-41c8-9808-0d9700fd9445",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ee73467f-3765-42d0-9f5f-8a4d83c8ad6b",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "d9603516-46c8-4848-8d5a-9df4c235cba0",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "35a36604-37ca-4e4e-9b25-210c56714762",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "78f1cf77-9956-4932-bf05-3eea9815d65f",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "9c224525-2fed-43cc-ba68-62c484197bc9",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "55e9f265-e5ad-4275-888c-62f2f14fec1c",
+    "name": "Choco Oat Latte",
+    "description": "Kombinasi cokelat premium dan susu segar, menghasilkan rasa yang kaya dan lembut.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/e6124fe1-a009-47cf-8694-49d2d278499e_116b0bdf-0af9-4e7c-83c1-587871d6bde9.jpeg",
+    "price": {
+      "original": 28000,
+      "selling": 14000
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "73ee47ac-4cbf-4197-91e5-861ba23f3ba5",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "403b13cd-6dc3-4572-896e-3ff0b627a75f",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "43e64c9b-6def-456b-a5b8-1b986f24390f",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "eefd4d05-d3be-4cd6-ab83-1edabf6ebb4c",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "91927c62-df2c-475f-bdad-75449dfbcc64",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "9853f7fe-7837-4540-888a-a520a492a95c",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5cc313eb-b220-42e7-a0ce-71fd2e0878f8",
+    "name": "Matcha Oat Latte",
+    "description": "Kombinasi premium matcha dan susu segar.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/caa75a90-2a5f-49ad-822d-9299a69f431d_322209a0-1979-4001-97ef-8ea594884b8c.jpeg",
+    "price": {
+      "original": 28000,
+      "selling": 14000
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "57818b8d-e4a8-49f1-97de-ffdc05476c68",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "04f0b1b2-278e-45d6-99b6-71ad804789f9",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "1f890da1-fae0-4316-b334-265d2886b669",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "210bd0b8-034a-4b41-a5e4-8ff98f7c2820",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "5e00fd88-c60a-4004-99f2-bfa2dc01b594",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "938a872d-8102-47c4-9efe-7ec3c6763c75",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "66f87112-ffc8-40a2-aa8d-39e8a46fe6d1",
+    "name": "Hojicha Oat Latte",
+    "description": "Perpaduan rasa manis dengan teknik pemanggangan dari hojicha menghasilkan warna yang khas, berbalut dengan tekstur creamy dari susu oat yang sehat. Cocok buat kalian yang menyukai rasa manis.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/743f1ef4-4078-4fdb-9f35-225de9aaf231_409f802d-1e91-4125-891d-25db6b392573.jpeg",
+    "price": {
+      "original": 30000,
+      "selling": 15000
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "145b6d67-2d30-4261-8cde-698f48ea5fd4",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "7fd1388d-a33e-4d3c-bc97-e94a2b8cd9e8",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "87b32ea4-52a3-40dc-9d81-7bbdb4f54d22",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "178f547d-8061-4dde-8fa8-31f3ca1dbdb7",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "01df9f23-47ef-4d22-9e73-3d2d99376531",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "ec47ff12-bed8-4ef8-af2b-e5575fae539f",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a24c12ac-a189-4492-af14-8f2fe5e6e69e",
+    "name": "Pink Pop Lemonade",
+    "description": "Perpaduan rasa lemon yang segar ditambahkan rasa manis dan It's Pink!",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/00bd5ff1-7b58-4b0c-a81d-64a9f4450642_f4907196-c5bc-4ce7-a44f-b3a72d99a8b4.jpeg",
+    "price": {
+      "original": 14000,
+      "selling": 7000
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "95bb4f44-af2f-4d3e-9522-22dcf10163d4",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "531f7e14-5a42-4487-8c9f-f19653f1f336",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "a13eccaa-1572-4576-a78a-bc65d95d75c4",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "d1b41567-9b5a-4336-9c1b-a09c9e8666fb",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "e7c8e8f5-f058-4772-bdb8-5acfbe77b57f",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "4443bc47-b2ab-4ec9-88c7-e4ab00365119",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "21b148b1-805b-4b2f-81ac-75b3d7612922",
+    "name": "Pink Pop Lemon Tea",
+    "description": "Perpaduan antara rasa asam manis dari lemon dan juga teh melati",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/84d4a453-f3cf-4b40-b0a1-b2fecc652e87_a383be84-f62e-487e-9e96-528542950b08.jpeg",
+    "price": {
+      "original": 17000,
+      "selling": 8500
+    },
+    "category": "Non Coffee",
+    "options": []
+  },
+  {
+    "id": "43b2d759-5ca7-4bcc-bfa8-c3e5a1170675",
+    "name": "Chocolate",
+    "description": "Kombinasi cokelat premium dan susu segar, menghasilkan rasa yang kaya dan lembut.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a45bd448-6e88-4372-9ae5-f2204e844d50_9f3c0163-6bff-40bb-9679-780b61c9204b.jpeg",
+    "price": {
+      "original": 21000,
+      "selling": 10500
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "8060aca6-176c-4394-97eb-2c39b77e83eb",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "a6df9879-a6cd-4075-a395-daa75f364cc5",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "cf2abd74-fe33-4a26-b3f4-d41b83863417",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "a9bebcfc-4200-4526-b19c-aa00d2df1e0e",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "b902a829-f7d8-4a4b-88c5-580d45678528",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "9dba9fcf-9aa4-48d1-a734-4f97943b4a56",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4f8f679f-44d8-448a-a490-40f914a28726",
+    "name": "Chocolate Frappe",
+    "description": "Cokelat yang dicampur dengan susu dan es. Whipped cream pada gambar tidak termasuk",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c4557287-c8cc-4858-8600-706d79b5f2fd_3d8d72fe-2cf4-4685-bc73-b2821ecfca9d.jpeg",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "dc0260aa-d30f-450d-9f17-27b2c3ce6feb",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "99b01eb5-9892-4edd-b1a9-c1c096a4d6e6",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "e080c7ed-cc2a-43fa-a36d-0484d939e216",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "c236718e-a03d-4fbc-8d2b-a76348bffa77",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "71da33fb-22de-4103-a425-924344773cfd",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "5befc841-30a0-441e-acd8-064a53724871",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b45ee012-11ca-44c4-b531-82cd7ee113ae",
+    "name": "Matcha Latte",
+    "description": "Kombinasi premium matcha dan susu segar.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/490403a8-7f54-422f-a8c5-e376c5453cd7_50898856-3e6d-4f21-b04c-f206262e13b5.jpeg",
+    "price": {
+      "original": 27000,
+      "selling": 13500
+    },
+    "category": "Non Coffee",
+    "options": [
+      {
+        "id": "77b10d93-7e58-4797-91a8-cf94fa678e7a",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "0586236f-016f-4319-ae16-42a8b0f31330",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "ef995a9f-61ba-4f1e-a2de-b29817f1a289",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "4690bede-167f-4003-9d34-ab6512a22e6b",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "8f59063c-48f7-4b56-b18d-2c1fa2ccb019",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "fac15c31-a0a3-4d2c-b356-654509d37170",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8bc1fffe-2fb1-4e21-a22d-2642763feda8",
+    "name": "Pistachio Chocolate",
+    "description": "Perpaduan mewah antara cokelat premium dan pistachio asli, menghasilkan rasa yang kaya, nutty, dan creamy.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/993c7445-565c-4eb6-9c4b-3db8d18392c9_1sIOIJXvEwEOD3KBHodxMlg73p1MUuKr9.jpeg",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Pistachio Series",
+    "options": [
+      {
+        "id": "341498b2-ef74-4928-a83d-e1e43f8324ea",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "5b4752ff-bbb1-4489-8075-4715587daccf",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Hot",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "edd1d06c-03b0-49b7-8cd3-ef21c3e34637",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "b641190d-a2fb-480d-9479-cd6ae64c95ae",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "4df44da9-5497-4212-a888-88c4a083e59b",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "3f1cac8e-dfa6-4f89-84d3-e68d5206f79b",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "37a9c39d-6502-4982-8a4e-c7dbcd461dcc",
+    "name": "TOMORO Aren Latte",
+    "description": "\"Latte\" berarti susu di Italia. Kami menggunakan 100% gula aren dari Indonesia, dicampurkan dengan espresso dan susu yang di steam dengan busa susu tipis di atasnya.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ca13828d-3be8-402d-9804-a5bd7cb2728b_9e7c646f-6f7f-40c6-a4c2-18fe8d134e88.png",
+    "price": {
+      "original": 20000,
+      "selling": 10000
+    },
+    "category": "Tomoro Signature",
+    "options": [
+      {
+        "id": "bb4b9da4-2abb-44b0-a252-d3850f5628e3",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "c895bbd8-de11-4b52-aa61-d758f96c8f3c",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "11836b7a-323a-4555-a69e-35c11ac46101",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "051fd9ec-0761-4813-a8b4-c8086b1a416a",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "011c48a5-fad9-4920-b5a5-48992e4f38b0",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "b482bb81-ca1c-4b7d-850c-908e8f0c9bfc",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3dffbd3e-d404-4ceb-b653-a333e21034f7",
+    "name": "TOMORO Oat Latte",
+    "description": "\"Latte\" berarti susu di Italia. Kami menggunakan 100% gula aren dari Indonesia, dicampurkan dengan espresso dan susu yang di steam dengan busa susu tipis di atasnya.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/ca13828d-3be8-402d-9804-a5bd7cb2728b_9e7c646f-6f7f-40c6-a4c2-18fe8d134e88.png",
+    "price": {
+      "original": 24000,
+      "selling": 12000
+    },
+    "category": "Tomoro Signature",
+    "options": [
+      {
+        "id": "38d61564-2da3-4e78-a681-2c09aa4117fd",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "fba532a8-790a-4d5a-b2d6-1413fb40d8a9",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "55ea6dbe-03ca-4dfc-a6c4-518711b961ef",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "b51f0aac-f338-45f4-a936-d63b78ba30c4",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "c91e48f2-19b6-4c56-9fca-ce9612bb328f",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "087a056d-0917-441e-93b0-9e9ee3145817",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bc24bb7d-ec4f-4308-b0c1-7e9f86848e3b",
+    "name": "Breve Latte",
+    "description": "Kami menggunakan half & half susu segar dan krim untuk membuat minuman kopi susu yang lembut dan lebih creamy",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5a6d1e20-43b8-46c0-ad16-f878e4764a09_08cdcce6-5b69-40f2-a9d8-696e73a915d1.png",
+    "price": {
+      "original": 30000,
+      "selling": 15000
+    },
+    "category": "Tomoro Signature",
+    "options": [
+      {
+        "id": "24d366a7-2ac0-4dde-b849-784d5545b12d",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "f4adecb7-050c-45fb-80f2-9473fceed9b1",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "682063f3-f69c-4011-b9e0-5db08475ad6e",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "5e72737a-31c2-4f64-822b-52be733f0e4f",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "168b5b4b-5104-42f1-9740-2ae7f1860a49",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "e529c03b-4402-465d-a312-4fb28cd98371",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da4afb65-dd6b-43bd-bef3-3045939b7016",
+    "name": "Peach Oolong Milk Tea",
+    "description": "Perpaduan elegan antara teh oolong harum dan aroma peach yang manis serta menyegarkan, dipadukan dengan susu creamy untuk menghadirkan pengalaman milk tea yang lembut dan fruity.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/b3d4d554-727a-40c5-9599-a391f6a9f495_1jeCjn3j2htCP_zQHEaZQd3aTfXYe4X9R.jpeg",
+    "price": {
+      "original": 19000,
+      "selling": 9500
+    },
+    "category": null,
+    "options": [
+      {
+        "id": "ea03ff96-8372-4b72-9902-ac7ae0f3e358",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "a2ed9a73-71c6-44d2-ab25-c78bb9311d9e",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "266174b7-5c35-42dd-ab00-f36732d663a7",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "2c1dc7eb-cc2e-4298-8e2d-2145e276f6d5",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "e52bbfff-2d35-455d-a825-f99203a5a673",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "b4b8d520-0aa0-43f7-b6e4-58c90ac28eb1",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e9fe9535-c330-4e1f-b42e-befc97525cea",
+    "name": "Cheese Cloud Chocolate",
+    "description": "Perpaduan antara tomoro blend espresso, susu yang creamy, dan cheese cloud foam yang manis gurih dan lembut",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/cd7d8266-d389-403c-ad58-987dfc36d61f_1poIMDlpELpSKYmVws3tRLlMX0bl2QQNU.png",
+    "price": {
+      "original": 26000,
+      "selling": 13000
+    },
+    "category": "Tomoro Signature",
+    "options": [
+      {
+        "id": "0a953c56-3cf1-48c8-97d7-af11227888f8",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "2023633a-1e6b-4f31-b68c-c1dd87371318",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "8aca246a-da35-4a7b-89a0-b7b6b4b37cae",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "5169b130-50ab-4e62-8036-7b20acace4ff",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "bd062209-2bbc-481f-8d61-d4814fc3cbc7",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "ca3bc231-4a6f-4756-a544-02242fca3d1d",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": false,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "+1 Shot Espresso",
+            "price": 5000,
+            "display_order": 0
+          },
+          {
+            "value": "SUgar Syrup",
+            "price": 0,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren SYrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "018ebff3-a750-41e3-9abb-07df7aec3f07",
+    "name": "Jasmine Green Milk Tea",
+    "description": "Perpaduan menyegarkan dari daun teh hijau melati premium yang dipadukan dengan dikombinasikan dengan susu creamy, menghasilkan milk tea yang seimbang dengan aroma floral di yang menyenangkan.",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/89df8df2-848c-41a5-8836-db3aeffd5191_1SaZFOvaa0zScWYTvu_NtpJmsseveis56.jpeg",
+    "price": {
+      "original": 19000,
+      "selling": 9500
+    },
+    "category": null,
+    "options": [
+      {
+        "id": "69a31d6a-b203-4e70-90be-5855820e7515",
+        "name": "Cup Size",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 0,
+        "values": [
+          {
+            "value": "Small",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "72f1cac0-d3bb-42e1-afe2-2c46388ff4be",
+        "name": "Temperature",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 1,
+        "values": [
+          {
+            "value": "Iced",
+            "price": 0,
+            "display_order": 0
+          }
+        ]
+      },
+      {
+        "id": "daf1a3fb-2e69-4fbf-8442-f75d1d71376d",
+        "name": "Sweetness",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 2,
+        "values": [
+          {
+            "value": "Normal Sweet",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Less Sweet",
+            "price": 0,
+            "display_order": 1
+          }
+        ]
+      },
+      {
+        "id": "d2e90dad-0ca5-4700-b8b8-1f1867271c0e",
+        "name": "Milk",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 3,
+        "values": [
+          {
+            "value": "Master Milk",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Coconut Milk",
+            "price": 10000,
+            "display_order": 1
+          },
+          {
+            "value": "Oat Milk",
+            "price": 10000,
+            "display_order": 2
+          }
+        ]
+      },
+      {
+        "id": "7f2e9b04-2538-4ed2-a6f7-23b0efcd5210",
+        "name": "Topping",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 4,
+        "values": [
+          {
+            "value": "No Topping",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Sea Salt Cloud",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Cheese Cloud",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Whipping Cream",
+            "price": 5000,
+            "display_order": 3
+          }
+        ]
+      },
+      {
+        "id": "6abc4812-8b64-4654-bd6f-20c0e9d20c38",
+        "name": "Add On",
+        "type": "radio",
+        "is_required": true,
+        "max_selections": 1,
+        "display_order": 5,
+        "values": [
+          {
+            "value": "Sugar Syrup",
+            "price": 0,
+            "display_order": 0
+          },
+          {
+            "value": "Additional Espresso Shot",
+            "price": 5000,
+            "display_order": 1
+          },
+          {
+            "value": "Caramel Sauce",
+            "price": 5000,
+            "display_order": 2
+          },
+          {
+            "value": "Vanilla Syrup",
+            "price": 5000,
+            "display_order": 3
+          },
+          {
+            "value": "Aren Syrup",
+            "price": 5000,
+            "display_order": 4
+          },
+          {
+            "value": "Caramel Syrup",
+            "price": 5000,
+            "display_order": 5
+          },
+          {
+            "value": "Manuka Honey Syrup",
+            "price": 5000,
+            "display_order": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e0f766a5-78ba-45fc-96a9-2d1d3fd73316",
+    "name": "Sea Salt Cloud Caramel Macchiato",
+    "description": "Perpaduan espresso, susu dan sirup caramel dengan tambahan vanilla cloud foam diatasnya",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/1123d7fc-6f6d-46db-be30-52c5bbc3125c_menu-item-image_1761546761827.jpg",
+    "price": {
+      "original": 30000,
+      "selling": 15000
+    },
+    "category": "Tomoro Signature",
+    "options": []
+  }
+]

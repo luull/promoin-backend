@@ -1,0 +1,494 @@
+[
+  {
+    "id": "26bab9cd-df96-4059-9fd8-e700ba555dbc",
+    "name": "Raspberry Currant Frappucino",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d499f144-9a01-4333-bf11-1b2ca03a004b_menu-item-image_1750131127544.jpg",
+    "price": {
+      "original": 62000,
+      "selling": 38000
+    },
+    "category": "Blended Juice",
+    "options": []
+  },
+  {
+    "id": "360765b6-8223-453c-b024-6a7036370e9e",
+    "name": "Mango Passion Frappucino",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/faa29181-9a2d-44ee-9dcb-e2aad35161af_menu-item-image_1750131105376.jpg",
+    "price": {
+      "original": 62000,
+      "selling": 38000
+    },
+    "category": "Blended Juice",
+    "options": []
+  },
+  {
+    "id": "0742dc53-3ace-44cc-98bf-569836e2fea0",
+    "name": "Coffee Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/3b9ad648-cca1-4135-b492-d1f90edfbbe2_menu-item-image_1750131169131.jpg",
+    "price": {
+      "original": 67000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "2b87f813-f5bd-43cb-a27e-dda31ab23d0f",
+    "name": "Mocha Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6dc07bfa-38d4-4c4f-9a04-d0b28910d144_menu-item-image_1750131199438.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "8af280a7-8008-4be4-bd81-03107dc12bed",
+    "name": "Dark Mocha Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6dc07bfa-38d4-4c4f-9a04-d0b28910d144_menu-item-image_1750131199438.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "8675d9cc-52b2-4bf7-adbd-c2d7c269672c",
+    "name": "Javachip Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/56c12a5f-0faf-4cde-92d7-6acc1449e8f2_menu-item-image_1750131550470.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "d1b94fd7-c3d1-4460-8ef7-0a2d6ee07e17",
+    "name": "Caramel Javachip Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/63f00c49-8296-42a7-9795-e9859e69a170_menu-item-image_1750131611696.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "100812ec-0f92-4af0-a4a7-c927088db656",
+    "name": "Caramel Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/df9bf807-7df2-4a76-914f-dd9ada2b6a6f_menu-item-image_1750131319694.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Coffee",
+    "options": []
+  },
+  {
+    "id": "b2b41c3a-eedf-4352-8da6-72cf8de50646",
+    "name": "Double Chocolate Cream Frappucino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a73663c0-3610-44c9-a52d-2a48f5cadb87_menu-item-image_1750131699598.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Cream",
+    "options": []
+  },
+  {
+    "id": "f02e2eb5-99c0-4497-9b27-2942163714bd",
+    "name": "Green Tea Cream Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/59fe1efd-26d7-4f67-b557-dc869d3241a1_menu-item-image_1750131717149.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Blended Cream",
+    "options": []
+  },
+  {
+    "id": "40084652-fb92-4667-bc73-210aa5fcb1ec",
+    "name": "Caramel Cream Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5e0c224f-77cf-472d-acea-1c6298b6764f_menu-item-image_1750131519138.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Cream",
+    "options": []
+  },
+  {
+    "id": "a53ada7b-9192-4ec0-8b6b-ae5e3f77a3a1",
+    "name": "Vanilla Cream Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d3456c18-7bc5-4da6-bdfa-bd8f6037c84e_menu-item-image_1750131443948.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Cream",
+    "options": []
+  },
+  {
+    "id": "44a233bd-8768-4607-9086-79f9249035fd",
+    "name": "Salted Caramel Cream Frappuccino",
+    "description": "Untuk menjaga kualitas, produk ini tidak menggunakan Whipped Cream",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/03600a91-03aa-47b0-ac47-f623dbc8161f_menu-item-image_1750131645327.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Blended Cream",
+    "options": []
+  },
+  {
+    "id": "d215939d-9415-49bd-a8ef-b7dfa864c397",
+    "name": "Mango Passion Frappucino",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/faa29181-9a2d-44ee-9dcb-e2aad35161af_menu-item-image_1750131105376.jpg",
+    "price": {
+      "original": 62000,
+      "selling": 38000
+    },
+    "category": "Blended Juice",
+    "options": []
+  },
+  {
+    "id": "861a3047-60fd-4f3f-8b02-484cdbde6c94",
+    "name": "Raspberry Currant Frappucino",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d499f144-9a01-4333-bf11-1b2ca03a004b_menu-item-image_1750131127544.jpg",
+    "price": {
+      "original": 62000,
+      "selling": 38000
+    },
+    "category": "Blended Juice",
+    "options": []
+  },
+  {
+    "id": "2f7a68cc-992a-4cc9-b6e1-062d7e570fa1",
+    "name": "Cold Brew Coffee",
+    "description": "Minuman ini Tidak Mengandung Gula",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/de5576a5-9562-4e7d-a85c-44654b809311_menu-item-image_1750059926753.jpg",
+    "price": {
+      "original": 57000,
+      "selling": 38000
+    },
+    "category": "Brewed Coffees",
+    "options": []
+  },
+  {
+    "id": "3346db44-b420-4ba5-9fc4-d90d76060f39",
+    "name": "Vanilla Sweet Cream Cold Brew",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/cd697a1a-3f3e-437d-83ce-8d628c0b7a35_menu-item-image_1750059948769.jpg",
+    "price": {
+      "original": 63000,
+      "selling": 38000
+    },
+    "category": "Brewed Coffees",
+    "options": []
+  },
+  {
+    "id": "a3349821-e5bd-419d-81af-8ac7b2b90b5d",
+    "name": "Signature Chocolatte",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/f8098a73-23ee-467c-bc05-0204b5f54138_menu-item-image_1750133838259.jpg",
+    "price": {
+      "original": 67000,
+      "selling": 38000
+    },
+    "category": "Chocolate",
+    "options": []
+  },
+  {
+    "id": "65bb3848-968c-4c5f-a40a-702fb91711ec",
+    "name": "Green Tea Latte",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/bef525e0-95cb-439d-abdb-56db4c25bd96_menu-item-image_1750133872225.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Chocolate",
+    "options": []
+  },
+  {
+    "id": "173fda57-01d7-498f-a3d4-fc93f3eb0d3e",
+    "name": "Caramel Macchiatto",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/e8328b04-a98b-4bb3-a606-34e7ed443240_menu-item-image_1750059734214.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "c3fd85e0-fb50-4f6f-a373-2f67a9814034",
+    "name": "Caffe Latte",
+    "description": "Minuman ini Tidak Mengandung Gula",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/415c11b3-b898-412f-9d16-01e56feff023_menu-item-image_1750058214606.jpg",
+    "price": {
+      "original": 59000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "d49925dc-6d3b-4702-ac4a-6eb36ac38eb1",
+    "name": "Americano",
+    "description": "Minuman ini Tidak Mengandung Gula",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/7d7971f2-9654-4e5e-b310-86a61e945d1a_menu-item-image_1750058167926.jpg",
+    "price": {
+      "original": 48000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "cad36625-1221-4909-a490-c00f05513911",
+    "name": "Double Shot Iced Shaken Espresso",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c87b3837-de35-4bd3-8edb-7df4eff381e8_menu-item-image_1750059891265.jpg",
+    "price": {
+      "original": 58000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "02285fe1-ba25-418e-8abe-03432de2b302",
+    "name": "Cappuccino",
+    "description": "Minuman ini Tidak Mengandung Gula",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/99c62715-ad55-44fc-99e0-ec6e27940b4a_menu-item-image_1750058195574.jpg",
+    "price": {
+      "original": 59000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "4c22047c-b6ad-4a31-ad57-a57165a1c396",
+    "name": "Caffe Mocha",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6723fc31-f803-47ea-a791-7106139fc8c1_menu-item-image_1750058360176.jpg",
+    "price": {
+      "original": 69000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "a1062a8e-cf70-4951-9c88-c205110f0736",
+    "name": "Asian Dolce Latte",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/72b1d39d-5288-4661-8223-42e90fd4587f_menu-item-image_1750059755765.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "4bca5c7b-505d-4c89-a953-6b7592f6bcc6",
+    "name": "Flat White",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d3456c18-7bc5-4da6-bdfa-bd8f6037c84e_menu-item-image_1750131443948.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "f46c88ae-8064-4949-9e78-3c42af037019",
+    "name": "White Chocolatte Mocha",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/5bc75e74-c884-4e03-b5c8-ca7201f6d464_menu-item-image_1750059799409.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "e31c0467-16ec-4460-9ecf-5d7c195a953c",
+    "name": "Brown Sugar Latte",
+    "description": "Untuk menjaga kualitas, tingkat kemanisan minuman ini sudah ditetapkan dan tidak dapat diubah",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/67f2e8af-f207-426c-9f00-d3207573c9b7_menu-item-image_1750059636559.jpg",
+    "price": {
+      "original": 73000,
+      "selling": 38000
+    },
+    "category": "Espresso Beverages",
+    "options": []
+  },
+  {
+    "id": "ac239ddf-4a24-4e60-90ad-047aed52a941",
+    "name": "Iced Strawberry Acai Lemonade",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/928f2e76-daa7-40f9-be75-05053125b8f9_menu-item-image_1750140906892.jpg",
+    "price": {
+      "original": 62000,
+      "selling": 38000
+    },
+    "category": "Refreshers",
+    "options": []
+  },
+  {
+    "id": "ab6afcb1-eb0d-4517-9e7a-0fa0a633a3fb",
+    "name": "Teavana Iced Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/9f819172-5818-42c1-a027-ee53a6167711_menu-item-image_1750140497030.jpg",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "b7193109-3c3d-4e6e-9fd3-96e149ba697f",
+    "name": "Iced Lemonade Shaken Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c74a00d3-ca48-467a-a85b-c9af8d11ce97_menu-item-image_1750140860253.jpg",
+    "price": {
+      "original": 49000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "80de52e7-156d-40f7-b274-1159da877859",
+    "name": "Iced Shaken Pink Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/928f2e76-daa7-40f9-be75-05053125b8f9_menu-item-image_1750140906892.jpg",
+    "price": {
+      "original": 57000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "d561318d-bfe4-42be-a979-1bf861ccefeb",
+    "name": "Chai Tea Latte",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/35c6d634-893c-4a3f-a49a-d8b8318b78d6_menu-item-image_1750133954777.jpg",
+    "price": {
+      "original": 68000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "66bd0a64-b9b2-45ef-8159-93480b9b94f5",
+    "name": "Earl Grey Tea Latte",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6ecdc454-369f-4677-b643-2d05dbe1fb90_menu-item-image_1750134041482.jpg",
+    "price": {
+      "original": 59000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "fedfdc36-327d-4abf-8647-06ba7e571885",
+    "name": "Teavana English Breakfast Tea",
+    "description": "Minuman ini Tidak Mengandung Gula",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a7b32dd2-4c48-4573-8943-88a16d7463fe_menu-item-image_1738826830248.jpg",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "c8c13936-a6e7-4572-8a47-6b481345936b",
+    "name": "Teavana Earl Grey Hot Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a7b32dd2-4c48-4573-8943-88a16d7463fe_menu-item-image_1738826830248.jpg",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "d87db399-f7d0-4457-9872-366514e21a73",
+    "name": "Teavana Mint Citrus Hot Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/da15dcc6-dc48-4b52-b836-e004ff8d6f2f_menu-item-image_1738826844488.jpg",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "3792b4a8-e8a5-46f6-9dbc-63cb13986296",
+    "name": "Teavana Chai Hot Tea",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/011edccb-d9dc-442d-97d9-df7ee58cd0b6_menu-item-image_1738826814882.jpg",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "d2694085-937d-48b7-b953-b3fc6b130922",
+    "name": "Youthberry Hot Tea",
+    "description": "",
+    "image_url": "https://www.starbucks.hu/sites/starbucks-hu-pwa/files/styles/c04_image_text_grid_600x600/public/2021-11/Youthberry%20Tea.jpeg.webp",
+    "price": {
+      "original": 38000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  },
+  {
+    "id": "fb7f4bd1-27e0-4cad-88fa-a0e9df9573f4",
+    "name": "Vanilla Black Tea Latte",
+    "description": "",
+    "image_url": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/16f78522-d684-4644-b903-9c16d8b7fa71_menu-item-image_1750134080066.jpg",
+    "price": {
+      "original": 59000,
+      "selling": 38000
+    },
+    "category": "Tea Beverages",
+    "options": []
+  }
+]
